@@ -7,4 +7,4 @@
 <p>
 <img src="../images/impres.jpg"/>
 <h1>Fun Facts</h1>
-<p>1961 Thats the year Barack Obama was born and JFK became president lots of progress </p>
+<p>1961 was the year that Barack Obama was born and JFK became president lots of progress </p>
