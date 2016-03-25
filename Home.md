@@ -5,5 +5,5 @@
 <body>
 <h1>Sprite has been around since 1961</h1>
 <p>
-<img src=".impres.jpg"/>
+<img src="../images/impres.jpg"/>
 
