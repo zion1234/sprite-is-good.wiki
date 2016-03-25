@@ -6,4 +6,5 @@
 <h1>Sprite has been around since 1961</h1>
 <p>
 <img src="../images/impres.jpg"/>
-
+<h1>Fun Facts</h1>
+<p>1961 Thats the year Barack Obama was born and JFK became president lots of progress </p>
